@@ -1,0 +1,22 @@
+Files still needed before this project can run or be deployed:
+
+1. src/rag_engine.py
+   Imported by app.py and cli.py. Must contain ISLRagEngine.
+
+2. src/cnn_predictor.py
+   Imported by app.py. Must contain ISLCnnPredictor and load the CNN model.
+
+3. data/isl_knowledge.csv
+   Knowledge-base CSV used by app.py. Expected columns:
+   id, sign, meaning, description, example, notes
+
+4. models/class_names.json (if required by the CNN predictor)
+   The 29 class labels in the exact order used when training Sign_Language_CNN.
+   Do not guess these labels; obtain them from the original training dataset/notebook.
+
+The supplied CNN model is included at:
+models/sign_language_model.h5
+
+This is an organized project package, NOT yet deployment-ready. Do not deploy until
+the missing source files and dataset are added and the imports/model preprocessing
+have been checked.

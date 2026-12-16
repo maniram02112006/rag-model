@@ -1,0 +1,13 @@
+faiss-cpu>=1.7.4
+transformers>=4.38.0
+sentencepiece>=0.1.99
+accelerate>=0.26.0
+torch>=2.1.0
+pandas>=2.0.0
+numpy>=1.24.0
+pillow>=10.0.0
+fastapi>=0.115.0
+uvicorn>=0.30.0
+python-multipart>=0.0.18
+# Optional: required only if you use the Keras .h5 CNN image classifier
+tensorflow>=2.15.0
